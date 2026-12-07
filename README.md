@@ -12,7 +12,7 @@ Record a mould’s motion, air temperature and humidity, then compare runs to se
 
 - **Original** accepts two temperature probes and a strain gauge for trials where you also need to measure the mould itself.
 - **Compact** captures vibration at up to 500 Hz and pairs an OLED display with a removable memory card.
-- **Mini** fits the same high-rate motion capture into a 49.2 mm-long case with a single button and built-in storage.
+- **Mini** fits the same high-rate motion capture into a 52.47 mm-long case with a single button and built-in storage.
 
 ## Development status
 
@@ -28,7 +28,7 @@ Record a mould’s motion, air temperature and humidity, then compare runs to se
 
 | Feature | [Original](original/README.md) | [Compact](compact/README.md) | [Mini](mini/README.md) |
 | --- | --- | --- | --- |
-| Dimensions (L × W × H) | 87.4 × 73.2 × 27.75 mm¹ | 71 × 43.6 × 26 mm | 49.2 × 23.2 × 15.3 mm |
+| Dimensions (L × W × H) | 87.4 × 73.2 × 27.75 mm¹ | 71 × 43.6 × 26 mm | 52.47 × 24.00 × 16.82 mm |
 | Display | OLED | OLED | Status LED |
 | Motion sensor | 3-axis | 3-axis | 3-axis |
 | Motion recording | Up to 500 Hz | Up to 500 Hz | Up to 500 Hz |

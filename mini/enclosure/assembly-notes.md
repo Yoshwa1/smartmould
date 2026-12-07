@@ -2,15 +2,15 @@
 
 From the [print folder](print), order one each of Tray.stl, Battery-cover.stl and Lid.stl in unfilled MJF PA12, natural grey finish. Specify millimetres and 100% scale. Use the Mini B logger PCB and the [temperature adapter](../pcb/battery-adapter/SmartMould-Battery-Adapter.kicad_pro).
 
-The PA12 revision has 0.95 mm adapter end stops, 0.75 mm side stops, four 1.10 × 1.00 mm separator feet and 0.60 mm slots on three sides of the record button. Ask the printer to clean the button slots and sensor vents. On the first print, check that the button springs back, the lid snaps hold the board during USB insertion, and the separator clears the dummy pack and dressed leads.
+Use all three STLs from the same revision. The lid roof, battery-cover plate, tray floor and long sidewalls are 1.20 mm nominal. The four end snaps have 1.10 mm tongues and latch through windows in the tray. Clean the 0.60 mm record-button slots and sensor openings after printing. Check button return, snap engagement, cable insertion and pouch clearance on the first print.
 
-| Dimension | BAK Mini | A2 limit | Clearance to A2 limit |
-|---|---:|---:|---:|
-| Length | 49.2 mm | 52.6 mm | 3.4 mm |
-| Width | 23.2 mm | 21.5 mm | −1.7 mm |
-| Height | 15.3 mm | 15.5 mm | 0.2 mm |
+| Dimension | Revised Mini | A2 limit | Clearance to A2 limit |
+| --- | ---: | ---: | ---: |
+| Length | 52.47 mm | 52.6 mm | 0.13 mm |
+| Width | 24.00 mm | 21.5 mm | −2.50 mm |
+| Height | 16.82 mm | 15.5 mm | −1.32 mm |
 
-The tray is dimensioned for a 27 × 21 × 4.3 mm finished pack body, using the largest width and length and a conservative thickness from the pack drawing. The 21.6 mm pocket gives 0.3 mm per side at maximum width. Two 0.8 mm printable walls bring the overall width to 23.2 mm. At the A2 width the same 21 mm pack would leave only 0.25 mm per wall even with zero lateral clearance. The 4.75 mm pocket depth gives 0.45 mm above the assumed 4.3 mm pack. Verify the wrapped, fully charged pack and required life-cycle expansion with the supplier. Use a non-compressive end spacer sized to the actual pack to take up length variation for vibration trials.
+The 21.60 mm internal width allows 0.30 mm per side for a 21 mm-wide pack. The 4.75 mm floor-to-cover gap leaves 0.45 mm above the 4.30 mm pack envelope. The PCB sits 2.00 mm above the cover plate. Verify wrapped pack dimensions, expansion allowance and lead routing with a physical sample. Use a non-compressive end spacer sized to the actual pack for vibration trials.
 
 ## Connector and harness
 
